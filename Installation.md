@@ -99,4 +99,4 @@ For deeper diagnosis, see [Troubleshooting and FAQ](Troubleshooting-and-FAQ).
 
 ## 2.0 installation note
 
-The 2.0 release adds a language step to the installer for English, Simplified Chinese, Traditional Chinese, French and Hindi. That is **planned**, not part of 1.1.0. See [Languages and CSV import](Languages-and-CSV-Import).
+The 2.0 release adds a language step to the installer for English, Simplified Chinese, Traditional Chinese, French and Hindi. That choice sets the **store-wide** language used by the storefront, customer account, checkout and admin — not only the installer. The store language can be changed later in Settings. That is **planned**, not part of 1.1.0. See [Languages and CSV import](Languages-and-CSV-Import).

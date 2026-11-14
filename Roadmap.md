@@ -13,7 +13,7 @@ The free core is available from [download.shopkeeprr.com](https://download.shopk
 | Admin Marketplace Update | Update checks, compatibility/release notes, verified single-module update and rollback, catalogue refresh. |
 | System Health & Diagnostics | Health checks, status cards, 7/30-day SVG charts, redacted diagnostic export, health snapshot stored with backups. |
 | Backup & Restore Points | Health-gated verified backups, manifest/checksums/integrity, retention, guarded restore, pre-restore rollback. |
-| Language Updates | Installer language picker; English, Simplified Chinese, Traditional Chinese (Taiwan), French and Hindi. |
+| Language Updates | Installer-chosen **store-wide** language (English, Simplified Chinese, Traditional Chinese (Taiwan), French, Hindi) used by storefront, customer account, checkout and admin; changeable in Settings; per-admin override. |
 | Product CSV Import | Products and variants, mapping, preview, dry run, create/update/upsert, duplicate SKU handling, error report. |
 
 ### Deferred to 2.0.x

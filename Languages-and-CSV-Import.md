@@ -4,7 +4,9 @@
 
 ## Languages
 
-The 2.0 installer will offer a language step before the requirements check. The selected language is written to `.env` and becomes the initial store locale; the admin can change it later.
+The 2.0 installer will offer a language step before the requirements check. That choice is the **store-wide language**, not an installer-only setting: it is written to `.env` and becomes the initial `site.locale` used by the storefront, customer account, checkout and admin. The administrator can change the store language later in Settings.
+
+A per-user admin language is an optional override. It does not change the storefront or the store-wide default.
 
 MVP locales:
 
@@ -26,6 +28,16 @@ Hong Kong Traditional Chinese (`zh_HK`) is deferred to 2.0.x.
 - Authentication and common validation messages.
 
 Merchant-entered product/page content is **not** machine-translated. The store currency is not converted; only number/date formatting follows the locale.
+
+### Store-wide behavior
+
+- The installer selection sets the default for the whole store.
+- Changing `site.locale` in Settings changes the default for storefront, account,
+  checkout and admin.
+- A storefront visitor may switch language when more than one locale is enabled; it
+  changes the presentation, not prices or currency.
+- An admin's per-user locale overrides the admin UI only. It must not change the
+  storefront default.
 
 ### Fallback
 
