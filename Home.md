@@ -52,6 +52,14 @@ Read [Store models](Store-Models) before choosing. The model can be changed late
 - **2.0** is the next release, targeted for **13 December 2026**. It covers Admin Marketplace updates, System Health charts, Backup and Restore Points, installer language selection (English, Simplified and Traditional Chinese, French and Hindi), and Product CSV Import. The scope is still a **draft**; see [Roadmap](Roadmap).
 - **Extensions** are distributed through [ShopKeeprr Store](https://store.shopkeeprr.com/). The core and the Store are separate: installing the core does not create a Store account.
 
+### 2.0 draft pages
+
+- [Roadmap and scope](Roadmap)
+- [Languages and CSV import](Languages-and-CSV-Import)
+- [System health](System-Health)
+- [Marketplace updates](Marketplace-Updates)
+- [Backups and restore](Backups-and-Restore)
+
 ## Quick start
 
 ```bash
