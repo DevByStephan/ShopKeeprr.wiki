@@ -32,7 +32,7 @@ ShopKeeprr is used by solo store owners, small teams, agencies, developers and p
 
 ## Support expectations
 
-The free core is supported through public documentation and the issue tracker. Response times depend on maintainer availability; there is no guaranteed SLA for free support. Store purchases and extensions have their own support terms. If you need a guaranteed response or hands-on help, agree that separately before relying on it.
+The free core is supported through public documentation and the issue tracker. Response times depend on maintainer availability; there is no guaranteed SLA for free support. Store purchases and extensions have their own support terms. If you need a guaranteed response or hands-on help, agree that separately before relying on it. See [License and support terms](License-and-Support-Terms).
 
 ## Community behavior
 

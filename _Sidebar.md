@@ -45,6 +45,7 @@
 **Community**
 
 - [Support and community](Support-and-Community)
+- [License and support terms](License-and-Support-Terms)
 - [Contributing](Contributing)
 - [Glossary](Glossary)
 - [Wiki style guide](Wiki-Style-Guide)
